@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "smpcore:block/cooking_station_side",
+    "down": "smpcore:block/cooking_station_bottom",
+    "up": "smpcore:block/cooking_station_top",
+    "north": "smpcore:block/cooking_station_front",
+    "east": "smpcore:block/cooking_station_side",
+    "south": "smpcore:block/cooking_station_side",
+    "west": "smpcore:block/cooking_station_side"
+  }
+}
