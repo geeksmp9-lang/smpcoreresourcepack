@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "smpcore:reinforced_quartz_cracked2_frame2"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "smpcore:reinforced_quartz_cracked2_frame2"
+      }
+    ]
+  }
+}
