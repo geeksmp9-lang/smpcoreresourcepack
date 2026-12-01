@@ -4,7 +4,7 @@
     256
   ],
   "textures": {
-    "0": "smpcore:block/eye_of_cthulhu"
+    "0": "smpcore:item/eye_of_cthulhu"
   },
   "elements": [
     {
