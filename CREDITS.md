@@ -10,3 +10,6 @@ Do not use these on any paid-tier item.
 ## Confluence crate/fishing items (cf_*)
 247 item textures copied unmodified from the Confluence mod (Confluence-Team), CC BY-NC-SA 4.0. Placeholder art, non-commercial only; do not use on paid-tier items.
 Crate item models/textures (cf_*_crate) also from Confluence, CC BY-NC-SA 4.0, placeholder.
+
+## Structure loot items (cf_*, added with the chest loot tables)
+Textures from Confluence (Confluence-Team, CC BY-NC-SA 4.0) and TerraCurio (westernat/TerraCurio, LGPL-3.0). Placeholder art, non-commercial only.
