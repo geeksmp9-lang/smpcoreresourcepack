@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "smpcore:item/reinforced_quartz_chestplate_cracked1"
+  }
+}
