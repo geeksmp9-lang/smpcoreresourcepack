@@ -1,1 +1,1 @@
-{"parent": "minecraft:item/generated", "textures": {"layer0": "smpcore:item/cf_fiberglass_fishing_pole"}}
+{"parent": "minecraft:item/handheld_rod", "textures": {"layer0": "smpcore:item/cf_fiberglass_fishing_pole"}}

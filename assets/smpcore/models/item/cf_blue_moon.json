@@ -1,1 +1,1 @@
-{"parent": "minecraft:item/generated", "textures": {"layer0": "smpcore:item/cf_blue_moon"}}
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "smpcore:item/cf_blue_moon"}}
