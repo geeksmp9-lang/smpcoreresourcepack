@@ -111,5 +111,15 @@
   "effect.smpcore.crate_boost": "Crate Boost",
   "effect.smpcore.swiftness_boost": "Swiftness Boost",
 
-  "stat.smpcore.custom_fish_caught": "Custom Fish Caught"
+  "stat.smpcore.custom_fish_caught": "Custom Fish Caught",
+
+  "item.smpcore.reinforced_quartz_helmet": "Reinforced Quartz Helmet",
+  "item.smpcore.reinforced_quartz_chestplate": "Reinforced Quartz Chestplate",
+  "item.smpcore.reinforced_quartz_leggings": "Reinforced Quartz Leggings",
+  "item.smpcore.reinforced_quartz_boots": "Reinforced Quartz Boots",
+  "item.smpcore.reinforced_quartz_sword": "Reinforced Quartz Sword",
+  "item.smpcore.reinforced_quartz_pickaxe": "Reinforced Quartz Pickaxe",
+  "item.smpcore.reinforced_quartz_axe": "Reinforced Quartz Axe",
+  "item.smpcore.reinforced_quartz_shovel": "Reinforced Quartz Shovel",
+  "item.smpcore.reinforced_quartz_hoe": "Reinforced Quartz Hoe"
 }
