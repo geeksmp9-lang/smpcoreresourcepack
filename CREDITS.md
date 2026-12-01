@@ -6,3 +6,6 @@
 **CC BY-NC-SA** (https://creativecommons.org/licenses/by-nc-sa/4.0/).
 Not modified. Used only for the non-commercial contributor reward item, and only until we draw our own.
 Do not use these on any paid-tier item.
+
+## Confluence crate/fishing items (cf_*)
+247 item textures copied unmodified from the Confluence mod (Confluence-Team), CC BY-NC-SA 4.0. Placeholder art, non-commercial only; do not use on paid-tier items.
