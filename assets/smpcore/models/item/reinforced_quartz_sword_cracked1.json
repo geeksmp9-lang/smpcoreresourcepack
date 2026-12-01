@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "smpcore:item/reinforced_quartz_sword_cracked1"
+  }
+}
