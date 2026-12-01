@@ -13,3 +13,6 @@ Crate item models/textures (cf_*_crate) also from Confluence, CC BY-NC-SA 4.0, p
 
 ## Structure loot items (cf_*, added with the chest loot tables)
 Textures from Confluence (Confluence-Team, CC BY-NC-SA 4.0) and TerraCurio (westernat/TerraCurio, LGPL-3.0). Placeholder art, non-commercial only.
+
+## Boss bar HUD (font glyphs)
+assets/smpcore/font/hud.json and textures/font/hud/eye_bar.png are original pixel art made for SMPCore. The transparent boss_bar sprites hide the vanilla bar so the glyph title shows. The layout (icon, bar, numbers, colour change in phase two) is a common boss-health-bar design, with Yet-Another-Boss-Health-Bar (Flashkirby, MIT) as a design reference only; no code or art was taken from it.
