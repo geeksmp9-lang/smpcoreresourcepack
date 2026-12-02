@@ -16,3 +16,6 @@ Textures from Confluence (Confluence-Team, CC BY-NC-SA 4.0) and TerraCurio (west
 
 ## Boss bar HUD (font glyphs)
 assets/smpcore/font/hud.json and textures/font/hud/eye_bar.png are original pixel art made for SMPCore. The transparent boss_bar sprites hide the vanilla bar so the glyph title shows. The layout (icon, bar, numbers, colour change in phase two) is a common boss-health-bar design, with Yet-Another-Boss-Health-Bar (Flashkirby, MIT) as a design reference only; no code or art was taken from it.
+
+## Demon Eye
+Demon Eye model and its eight texture variants (normal, dilated, cataract, sleepy, purple, demon_eye_7, owl, spaceship) are the server owner's own work.
