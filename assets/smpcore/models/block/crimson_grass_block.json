@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/dirt",
+    "side": "smpcore:block/crimson_grass_block_side",
+    "top": "smpcore:block/crimson_grass_block_top"
+  }
+}

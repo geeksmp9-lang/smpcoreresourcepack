@@ -1,0 +1,99 @@
+{
+  "textures": {
+    "bottom": "minecraft:block/mud",
+    "side": "smpcore:block/mushroom_grass_block_side",
+    "side1": "smpcore:block/mushroom_grass_block_side_mud",
+    "top": "smpcore:block/mushroom_grass_block_top",
+    "particle": "smpcore:block/mushroom_grass_block_top"
+  },
+  "render_type": "cutout_mipped",
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "texture": "#side1",
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#side1",
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#side1",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#side1",
+          "cullface": "west"
+        },
+        "down": {
+          "texture": "#bottom",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "texture": "#side",
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#side",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#top",
+          "cullface": "up"
+        }
+      },
+      "shade": false
+    }
+  ]
+}

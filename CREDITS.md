@@ -19,3 +19,6 @@ assets/smpcore/font/hud.json and textures/font/hud/eye_bar.png are original pixe
 
 ## Demon Eye
 Demon Eye model and its eight texture variants (normal, dilated, cataract, sleepy, purple, demon_eye_7, owl, spaceship) are the server owner's own work.
+
+## Biome blocks
+Textures and block models for corrupt/crimson/mushroom/void grass, ebonstone, ebonsand, crimstone, crimsand, ash block and end dirt are from Confluence (Confluence-Team), CC BY-NC-SA 4.0. Non-commercial only.
