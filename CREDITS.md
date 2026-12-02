@@ -26,3 +26,8 @@ Textures and block models for corrupt/crimson/mushroom/void grass, ebonstone, eb
 ## Enchanted Sword shrine items
 `cf_terragrim.png` and `cf_fake_sword.png` are from Confluence (Confluence-Team), CC BY-NC-SA 4.0, unmodified.
 `cf_enchanted_sword_hilt/middle/top.png` are cut from Confluence's Enchanted Sword texture (CC BY-NC-SA 4.0, modified: split into three pieces). Placeholder art, non-commercial only.
+
+## The Avatar of Emptiness
+Character by Lucille Karma (Wrath of the Gods), used with permission. 3D model, texture and idle animation by
+T-Posing Moldy (made in CraftyCraft iOS). `textures/item/avatar_of_emptiness.png` is their texture, padded to
+4096x256 (unchanged otherwise); `avatar_of_emptiness_cube_*` item models are generated from their model.
