@@ -22,3 +22,7 @@ Demon Eye model and its eight texture variants (normal, dilated, cataract, sleep
 
 ## Biome blocks
 Textures and block models for corrupt/crimson/mushroom/void grass, ebonstone, ebonsand, crimstone, crimsand, ash block and end dirt are from Confluence (Confluence-Team), CC BY-NC-SA 4.0. Non-commercial only.
+
+## Enchanted Sword shrine items
+`cf_terragrim.png` and `cf_fake_sword.png` are from Confluence (Confluence-Team), CC BY-NC-SA 4.0, unmodified.
+`cf_enchanted_sword_hilt/middle/top.png` are cut from Confluence's Enchanted Sword texture (CC BY-NC-SA 4.0, modified: split into three pieces). Placeholder art, non-commercial only.
