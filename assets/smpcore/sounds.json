@@ -83,5 +83,11 @@
     "sounds": [
       "smpcore:advancement/omega"
     ]
+  },
+  "eye_roar": {
+    "category": "hostile",
+    "sounds": [
+      "smpcore:eye_roar"
+    ]
   }
 }
