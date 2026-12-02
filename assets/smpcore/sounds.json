@@ -95,5 +95,11 @@
     "sounds": [
       "smpcore:eye_servant"
     ]
+  },
+  "eye_roar_high": {
+    "category": "hostile",
+    "sounds": [
+      "smpcore:eye_roar_high"
+    ]
   }
 }
