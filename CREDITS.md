@@ -31,3 +31,8 @@ Textures and block models for corrupt/crimson/mushroom/void grass, ebonstone, eb
 Character by Lucille Karma (Wrath of the Gods), used with permission. 3D model, texture and idle animation by
 T-Posing Moldy (made in CraftyCraft iOS). `textures/item/avatar_of_emptiness.png` is their texture, padded to
 4096x256 (unchanged otherwise); `avatar_of_emptiness_cube_*` item models are generated from their model.
+
+## King Slime (source models, not yet in the served pack)
+`sources/king_slime/`: the crown model is converted from Confluence's `CrownOfKingSlimeModel` (Confluence-Team, CC BY-NC-SA 4.0)
+and the body uses its `slime_king.png` texture on the vanilla slime shape. Used with LazyPillow's okay (Confluence). The
+`crown_drop` and `jump` animations are our own additions. Non-commercial only.
