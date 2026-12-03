@@ -6,5 +6,14 @@
       1
     ],
     "max_format": 97
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "betterhud_26_3",
+        "min_format": 97,
+        "max_format": 99
+      }
+    ]
   }
 }
