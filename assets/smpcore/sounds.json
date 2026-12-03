@@ -101,5 +101,14 @@
     "sounds": [
       "smpcore:eye_roar_high"
     ]
+  },
+  "eye_boss": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "smpcore:eye_boss",
+        "stream": true
+      }
+    ]
   }
 }
