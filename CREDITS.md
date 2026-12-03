@@ -36,4 +36,4 @@ T-Posing Moldy (made in CraftyCraft iOS). `textures/item/avatar_of_emptiness.png
 `sources/king_slime/`: the crown model is converted from Confluence's `CrownOfKingSlimeModel` (Confluence-Team, CC BY-NC-SA 4.0)
 and the body uses its `slime_king.png` texture on the vanilla slime shape. Used with LazyPillow's okay (Confluence). The
 `crown_drop` and `jump` animations are our own additions. Non-commercial only.
-The phase-two body (`slime_king_phase2.png`, `king_slime_body_phase2.bbmodel`) is a gray recolor of that same texture, with the face removed and a new highlight, made for the server. Non-commercial only.
+The phase-two body (`slime_king_phase2.png`, `king_slime_body_phase2.bbmodel`) is a gray recolor of that same texture, with the face kept and a new highlight, made for the server. Non-commercial only.
