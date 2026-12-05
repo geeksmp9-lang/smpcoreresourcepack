@@ -1,1 +1,1 @@
-{"parent": "minecraft:item/generated", "textures": {"layer0": "smpcore:item/cf_flower_of_fire"}}
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "smpcore:item/cf_flower_of_fire"}}

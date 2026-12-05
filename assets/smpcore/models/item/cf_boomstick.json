@@ -1,1 +1,1 @@
-{"parent": "minecraft:item/generated", "textures": {"layer0": "smpcore:item/cf_boomstick"}}
+{"parent": "smpcore:item/cf_base_gun", "textures": {"layer0": "smpcore:item/cf_boomstick"}}
