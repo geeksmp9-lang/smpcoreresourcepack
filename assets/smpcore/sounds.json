@@ -110,5 +110,10 @@
         "stream": true
       }
     ]
+  },
+  "h0rr4r_land": {
+    "sounds": [
+      "smpcore:h0rr4r/land"
+    ]
   }
 }
