@@ -115,5 +115,20 @@
     "sounds": [
       "smpcore:h0rr4r/land"
     ]
+  },
+  "gem.auratus.grapple": {
+    "sounds": [
+      "smpcore:gems/auratus_grapple"
+    ]
+  },
+  "gem.auratus.parry": {
+    "sounds": [
+      "smpcore:gems/auratus_parry"
+    ]
+  },
+  "gem.heretic.bloodsaws": {
+    "sounds": [
+      "smpcore:gems/heretic_bloodsaws"
+    ]
   }
 }
