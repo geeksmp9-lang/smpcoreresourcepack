@@ -35,3 +35,6 @@ T-Posing Moldy (made in CraftyCraft iOS). `textures/item/avatar_of_emptiness.png
 ## King Slime (source models, not yet in the served pack)
 `sources/king_slime/`: the phase-one crown is converted from Confluence's `CrownOfKingSlimeModel` (Confluence-Team, CC BY-NC-SA 4.0) and the body uses its `slime_king.png` texture on the vanilla slime shape. Used with LazyPillow's okay (Confluence). The eternity-mode crown (`*_eternity.bbmodel`, `crown_texture.png`) is a new original design made for the server, painted in a similar style. The `crown_drop`, `jump` and `eternity_switch` animations are our own additions. Non-commercial only.
 The phase-two body (`slime_king_phase2.png`, `king_slime_body_phase2.bbmodel`) is a gray recolor of that same texture, with the face kept and a new highlight, made for the server. Non-commercial only.
+
+## Stable Player Display
+The player display models and skin UV mapping are adapted from BradleyQ's [Stable Player Display](https://github.com/bradleyq/stable_player_display), dedicated under CC0 1.0. The item transforms and entity shaders are adapted for Minecraft 26.3. See `LICENSE-StablePlayerDisplay-CC0.txt`.
