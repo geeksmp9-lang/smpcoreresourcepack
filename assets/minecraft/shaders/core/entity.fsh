@@ -51,16 +51,6 @@ layout(location = 0) out vec4 fragColor;
 #ifdef MAYBE_PLAYERDISP
 layout(location = 8) in vec2 texCoord1;
 layout(location = 9) in float part;
-#define FADERANGE 12.0
-#define FADEBIAS 8.0
-#define MINALPHA 0.25
-
-const mat4 bayer4 = mat4( 0.0 / 16.0,  8.0 / 16.0,  2.0 / 16.0, 10.0 / 16.0,
-                         12.0 / 16.0,  4.0 / 16.0, 14.0 / 16.0,  6.0 / 16.0,
-                          3.0 / 16.0, 11.0 / 16.0,  1.0 / 16.0,  9.0 / 16.0,
-                         15.0 / 16.0,  7.0 / 16.0, 13.0 / 16.0,  5.0 / 16.0);
-                         
-
 #endif
 
 vec4 calculateFinalColor(vec4 color) {
@@ -90,6 +80,16 @@ vec4 calculateFinalColor(vec4 color) {
 
 void main() {
     vec4 color = texture(Sampler0, texCoord0);
+
+    #ifdef MAYBE_PLAYERDISP
+    // Composite translucent clothing in texture space before lighting. A
+    // screen-space Bayer mask crawls across animated limbs as they move.
+    if (part > 0.5 && color.a > 0.0 && color.a < 1.0) {
+        vec4 base = texture(Sampler0, texCoord1);
+        color.rgb = mix(base.rgb, color.rgb, color.a);
+        color.a += (1.0 - color.a) * base.a;
+    }
+    #endif
 
     #ifdef OIT_ADDITIVE
     color.a = min(0.99, color.a);
@@ -125,22 +125,5 @@ void main() {
     executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
     #else
     fragColor = calculateFinalColor(color);
-#if defined(MAYBE_PLAYERDISP) && !defined(OIT_ACCUMULATE)
-    if (part > 1.0 - 10e-6 && fragColor.a < 1.0) {
-        fragColor.a = max(fragColor.a, MINALPHA);
-
-        vec3 underCol = texture(Sampler0, texCoord1).rgb;
-        vec3 trueMix = mix(underCol, fragColor.rgb, fragColor.a);
-        float fade = mix(fragColor.a, 1.0, clamp((cylindricalVertexDistance - FADEBIAS) / (FADERANGE - FADEBIAS), 0.0, 1.0));
-
-        fragColor = vec4((trueMix - (1 - fade) * underCol) / fade,  fade);
-        if (fragColor.a < bayer4[int(gl_FragCoord.x) % 4][int(gl_FragCoord.y) % 4] + (0.5 / 16.0)) {
-            discard;
-        }
-        else {
-            fragColor.a = 1.0;
-        }
-    }
-#endif
     #endif
 }
