@@ -53,14 +53,14 @@ layout(location = 7) out vec2 texCoordGlint;
 
 #ifdef MAYBE_PLAYERDISP
 uniform sampler2D Sampler0;
-layout(location = 8) out vec2 texCoord1;
-layout(location = 9) out float part;
+// GLINT is excluded here, so location 7 is available for the whole quad.
+layout(location = 7) flat out vec2 displayPartAndSlim;
 #define SPACING 1024.0
 #define MAXRANGE (0.5 * SPACING)
 #define SKINRES 64
 
-#define SLIMCHECK0 vec2(54.0 / float(SKINRES), 20.0 / float(SKINRES))
-#define SLIMCHECK1 vec2(55.0 / float(SKINRES), 20.0 / float(SKINRES))
+#define SLIMCHECK0 ivec2(54, 20)
+#define SLIMCHECK1 ivec2(55, 20)
 
 
 #endif
@@ -91,23 +91,18 @@ void main() {
 
 #ifdef MAYBE_PLAYERDISP
     ivec2 dim = textureSize(Sampler0, 0);
-    part = 0.0;
-    texCoord1 = vec2(0.0);
+    displayPartAndSlim = vec2(0.0);
 
     // check world projmat (not gui), 64x64 texture (player tex dim), valid fog (not hand)
     if (abs(ProjMat[2][3]) > 10e-6 && dim.x == SKINRES && dim.y == SKINRES && FogRenderDistanceEnd > FogRenderDistanceStart) {
         int partId = -int((Position.y - MAXRANGE) / SPACING);
 
-        part = 0.0;
-
         if (partId >= 1 && partId <= 5) {
-            part = float(partId);
-            partId -= 1;
-            vec4 samp1 = texture(Sampler0, SLIMCHECK0);
-            vec4 samp2 = texture(Sampler0, SLIMCHECK1);
+            vec4 samp1 = texelFetch(Sampler0, SLIMCHECK0, 0);
+            vec4 samp2 = texelFetch(Sampler0, SLIMCHECK1, 0);
             bool slim = samp1.a == 0.0 || (((samp1.r + samp1.g + samp1.b) == 0.0) && ((samp2.r + samp2.g + samp2.b) == 0.0) && samp1.a == 1.0 && samp2.a == 1.0);
             vec3 wpos = Position;
-            wpos.y += SPACING * (partId + 1);
+            wpos.y += SPACING * float(partId);
             gl_Position = ProjMat * ModelViewMat * vec4(wpos, 1.0);
 
             sphericalVertexDistance = fog_spherical_distance(wpos);
@@ -116,7 +111,7 @@ void main() {
             // Pass the source head atlas coordinates through untouched. Quads
             // may be batched or sorted independently of their skin layer.
             texCoord0 = UV0;
-            texCoord1 = vec2(slim ? 1.0 : 0.0, 0.0);
+            displayPartAndSlim = vec2(float(partId), slim ? 1.0 : 0.0);
 
             return;
         }
