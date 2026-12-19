@@ -49,8 +49,7 @@ layout(location = 0) out vec4 fragColor;
 #endif
 
 #ifdef MAYBE_PLAYERDISP
-layout(location = 8) in vec2 texCoord1;
-layout(location = 9) in float part;
+layout(location = 7) flat in vec2 displayPartAndSlim;
 const vec4[] subuvs = vec4[](
     vec4(4.0,  0.0,  8.0,  4.0 ), // 4x4x12
     vec4(8.0,  0.0,  12.0, 4.0 ),
@@ -116,16 +115,16 @@ vec4 calculateFinalColor(vec4 color) {
 void main() {
     vec4 color;
     #ifdef MAYBE_PLAYERDISP
-    if (part > 0.5) {
+    if (displayPartAndSlim.x > 0.5) {
         // Resolve each face inside the quad, where its atlas tile is unambiguous.
         // The skull base occupies x=0..31 and the hat occupies x=32..63.
-        int bodyIndex = clamp(int(round(part)) - 1, 0, 4);
+        int bodyIndex = clamp(int(displayPartAndSlim.x) - 1, 0, 4);
         vec2 tileUV = clamp(texCoord0 * 8.0, vec2(0.0), vec2(7.99999, 1.99999));
         ivec2 tile = ivec2(floor(tileUV));
         int layer = tile.x / 4;
         int column = tile.x % 4;
         int face = tile.y == 0 ? clamp(column - 1, 0, 1) : column + 2;
-        int shape = bodyIndex == 2 ? 12 : ((bodyIndex < 2 && texCoord1.x > 0.5) ? 6 : 0);
+        int shape = bodyIndex == 2 ? 12 : ((bodyIndex < 2 && displayPartAndSlim.y > 0.5) ? 6 : 0);
         vec4 rect = subuvs[shape + face];
         vec2 pixel = floor(mix(rect.xy, rect.zw, fract(tileUV)));
         ivec2 uv = ivec2(origins[2 * bodyIndex + layer] + pixel);
