@@ -4,9 +4,7 @@
 #define MAX_BIT 10
 #define ADD_OFFSET 4095
 #define DEFAULT_OFFSET 10
-#if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
 #include <minecraft:fog.glsl>
-#endif
 #include <minecraft:dynamictransforms.glsl>
 #include <minecraft:oit.glsl>
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
@@ -34,7 +32,16 @@ vec4 texColor = texture(Sampler0, texCoord0).rrrr;
 #else
 vec4 texColor = texture(Sampler0, texCoord0);
 #endif
-vec4 color = texColor * vertexColor * ColorModulator;if (color.a < 0.1) {discard;}
+vec4 color = texColor * vertexColor * ColorModulator;
+#if defined(IS_GUI) || defined(IS_SEE_THROUGH)
+// Keep the Fog block active without applying distance fog to these pipelines.
+if (isnan(FogEnvironmentalStart)) {
+    discard;
+}
+#endif
+if (color.a < 0.1) {
+    discard;
+}
 #ifdef OIT_ALPHA_ONLY
 executeAlphaOnlyPhase(gl_FragCoord.z, color.a);
 #else
